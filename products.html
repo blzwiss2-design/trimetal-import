@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Produits</title>
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<nav class="page-nav">
+
+  <h1>TRIMETAL IMPORT</h1>
+
+  <div class="menu">
+
+  <a href="index.html">Accueil</a>
+  <a href="about.html">À propos</a>
+  <a href="products.html">Produits</a>
+  <a href="contact.html">Contact</a>
+
+  <a href="https://wa.me/213794987236" target="_blank" class="icon">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <a href="https://facebook.com" target="_blank" class="icon">
+    <i class="fa-brands fa-facebook"></i>
+  </a>
+
+  <a href="https://instagram.com" target="_blank" class="icon">
+    <i class="fa-brands fa-instagram"></i>
+  </a>
+
+</div>
+
+</nav>
+
+<section class="page-section">
+
+  <h2>Nos Produits</h2>
+
+  <div class="products">
+
+    <!-- Produit 1 -->
+
+    <div class="card"
+    onclick="openPopup(
+    'Visserie',
+    'Visserie professionnelle utilisée pour les travaux de construction, fixation et assemblage industriel.',
+    'https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?q=80&w=1200&auto=format&fit=crop'
+    )">
+
+      <img src="https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?q=80&w=1200&auto=format&fit=crop">
+
+      <div class="card-content">
+        <h3>Visserie</h3>
+        <p>Cliquez pour voir les détails</p>
+      </div>
+
+    </div>
+
+    <!-- Produit 2 -->
+
+    <div class="card"
+    onclick="openPopup(
+    'Fixation BTP',
+    'Solutions robustes pour le bâtiment et les travaux publics avec haute résistance.',
+    'https://images.unsplash.com/photo-1517048676732-d65bc937f952?q=80&w=1200&auto=format&fit=crop'
+    )">
+
+      <img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?q=80&w=1200&auto=format&fit=crop">
+
+      <div class="card-content">
+        <h3>Fixation BTP</h3>
+        <p>Cliquez pour voir les détails</p>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- Fenêtre Popup -->
+
+<div class="popup" id="popup">
+
+  <div class="popup-content">
+
+    <span class="close-btn" onclick="closePopup()">
+      ×
+    </span>
+
+    <img id="popup-img">
+
+    <h2 id="popup-title"></h2>
+
+    <p id="popup-description"></p>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
